@@ -16,3 +16,4 @@ time,deviceName,devEui,fPort,fCnt,uplink_time,schema_version,gatewayName,gateway
 2026-11-29 02:25:26,CSI_Heltec_V2,027c9ebd4613d001,11,244,2026-11-29T07:25:07.969+00:00,3.0,GatewayFacilidadesDobleBanda07,5813d3fffe4e3660,-116,1.8,2.0,244.0,600.0,99.0,25.0,1.73,8.5,922.0,False
 2026-11-29 02:35:26,CSI_Heltec_V2,027c9ebd4613d001,11,245,2026-11-29T07:35:07.989+00:00,3.0,GatewayFacilidadesDobleBanda07,5813d3fffe4e3660,-117,1.0,2.0,245.0,600.0,99.0,50.0,1.94,8.9,922.0,False
 2026-11-29 02:45:26,CSI_Heltec_V2,027c9ebd4613d001,11,246,2026-11-29T07:45:08.007+00:00,3.0,GatewayFacilidadesDobleBanda07,5813d3fffe4e3660,-115,1.8,2.0,246.0,600.0,99.0,27.0,1.72,7.93,922.0,False
+2026-11-29 02:55:26,CSI_Heltec_V2,027c9ebd4613d001,11,247,2026-11-29T07:55:08.026+00:00,3.0,GatewayFacilidadesDobleBanda07,5813d3fffe4e3660,-115,0.5,2.0,247.0,600.0,99.0,21.0,1.69,8.17,922.0,False
