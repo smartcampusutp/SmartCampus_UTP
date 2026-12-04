@@ -1,0 +1,2 @@
+time,deviceName,devEui,fPort,fCnt,uplink_time,schema_version,gatewayName,gatewayId,lorawan_rssi_dbm,lorawan_snr_db,receiver_id,sequence,window_seconds,coverage_pct,active_seconds,mean_score,max_score,min_score,age_end_seconds,partial
+2026-12-04 00:00:56,CSI_Heltec_V2,027c9ebd4613d001,11,948,2026-12-04T05:00:35.498+00:00,4.0,GatewayELIIDobleBanda07,00005813d369a095,-102,8.2,2.0,948.0,600.0,99.0,22.0,2.08,6.54,1.52,2805.0,False
