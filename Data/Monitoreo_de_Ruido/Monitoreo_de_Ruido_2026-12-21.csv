@@ -1,0 +1,9 @@
+time,deviceName,laeq_global_dB,dominant_class,dominant_pct,lafmax_dB,lafmax_class,LAeq_common,LAeq_impact,LAeq_rotarytool,LAeq_person,LAeq_vehicle,pct_common,pct_impact,pct_rotarytool,pct_person,pct_vehicle,L10_dB,L50_dB,L90_dB,rssi,snr
+2026-12-21 00:00:12,Lobby Civil,32.11,Silence,0.0,35.66,Silence,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,35.03,31.2,29.99,-101,7.8
+2026-12-21 00:01:12,Pasillo Decanato Eléctrica,20.1,Silence,0.0,21.51,Silence,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,21.36,19.91,19.07,-103,10.8
+2026-12-21 00:01:13,Salón - Uma Civil,41.09,Silence,0.0,43.94,Silence,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,43.0,41.05,39.71,-107,9.0
+2026-12-21 00:01:32,Laboratorios Eléctrica Superior,29.43,Silence,0.0,30.24,Silence,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,30.82,29.25,27.86,-93,11.8
+2026-12-21 00:01:53,Laboratorios Eléctrica Inferior,33.41,Silence,0.0,34.04,Silence,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,33.95,33.41,32.55,-117,-2.0
+2026-12-21 00:02:11,Laboratorios Civil Central,52.04,Group 1 (Common),78.73,53.64,Group 1 (Common),51.88,0.0,0.0,0.0,0.0,78.73,0.0,0.04,0.0,21.09,53.58,51.69,48.37,-117,-4.8
+2026-12-21 00:02:16,Salón - Extremo Eléctrica,21.77,Silence,0.0,23.72,Silence,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,24.44,21.36,20.81,-95,12.0
+2026-12-21 00:02:22,Salón - Extremo Civil,16.57,Silence,0.0,17.33,Silence,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,16.92,16.63,15.95,-106,6.5
