@@ -1,0 +1,2 @@
+time,deviceName,temperature,humidity,battery_mV,battery_voltage,sensor_ok,heater_used,interval_minutes,rssi,snr
+2026-12-27 00:02:29,NODO 1.24,25.06,85.37,3695.0,3.695,True,True,30.0,-119,-4.8
