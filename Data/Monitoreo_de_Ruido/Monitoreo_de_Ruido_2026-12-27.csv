@@ -1,0 +1,15 @@
+time,deviceName,laeq_global_dB,dominant_class,dominant_pct,lafmax_dB,lafmax_class,LAeq_common,LAeq_impact,LAeq_rotarytool,LAeq_person,LAeq_vehicle,pct_common,pct_impact,pct_rotarytool,pct_person,pct_vehicle,L10_dB,L50_dB,L90_dB,rssi,snr
+2026-12-27 00:00:43,Lobby Civil,43.15,Silence,0.0,44.79,Silence,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,44.74,42.43,41.46,-94,7.8
+2026-12-27 00:01:42,Salón - Uma Civil,9.68,Silence,0.0,10.26,Silence,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10.29,9.68,9.28,-97,12.8
+2026-12-27 00:01:44,Pasillo Decanato Eléctrica,20.16,Silence,0.0,21.04,Silence,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,20.6,20.21,19.66,-101,11.2
+2026-12-27 00:02:20,Laboratorios Eléctrica Inferior,22.35,Silence,0.0,23.34,Silence,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,23.52,22.43,20.82,-114,4.8
+2026-12-27 00:02:39,Laboratorios Civil Central,50.46,Group 1 (Common),74.91,52.22,Group 1 (Common),50.26,0.0,0.0,0.0,0.0,74.91,0.22,5.21,0.04,19.62,53.27,50.71,47.36,-99,11.5
+2026-12-27 00:02:43,Laboratorios Eléctrica Superior,10.43,Silence,0.0,10.87,Silence,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10.78,10.43,10.05,-95,12.5
+2026-12-27 00:02:49,Salón - Extremo Eléctrica,12.4,Silence,0.0,13.24,Silence,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12.93,12.15,11.75,-115,3.5
+2026-12-27 00:02:51,Salón - Extremo Civil,13.97,Silence,0.0,14.64,Silence,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14.66,13.85,13.56,-84,9.8
+2026-12-27 00:03:00,Pasillo Decanato Civil,34.67,Silence,0.0,35.84,Silence,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,35.73,34.83,33.41,-99,7.5
+2026-12-27 00:03:09,Pasillo Salones Eléctrica,5.26,Silence,0.0,6.49,Silence,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6.54,4.75,4.34,-114,1.0
+2026-12-27 00:03:13,Pasillo Salones Civil,16.78,Silence,0.0,17.38,Silence,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,17.38,16.84,16.22,-117,-0.8
+2026-12-27 00:04:09,Lobby Eléctrica,45.27,Mixed,60.46,46.53,Group 1 (Common),45.47,46.11,0.0,0.0,0.0,60.46,23.52,2.95,9.85,3.21,46.15,45.13,44.08,-109,7.0
+2026-12-27 00:04:13,Salón - Uma Eléctrica,8.55,Silence,0.0,9.6,Silence,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9.99,8.3,7.82,-105,7.2
+2026-12-27 00:04:19,Laboratorios Eléctrica Centro,12.29,Silence,0.0,13.03,Silence,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13.09,12.07,11.35,-102,8.5
