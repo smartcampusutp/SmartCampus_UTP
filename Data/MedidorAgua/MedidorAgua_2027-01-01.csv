@@ -1,0 +1,2 @@
+time,deviceName,meterSerialNumber_tag,totalFordwardFlow,instantFlow,Vbat,time_meter_unix,time_meter_str,rssi,snr
+2027-01-01 00:10:30,32862-710,32862710,805.964,0.0,3.68,1798762200000.0,2027-01-01 00:10:00,-100,7.2
